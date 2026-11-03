@@ -1,90 +1,66 @@
-# HUNEM_RPM
+# HUNEM_RPM and *In Core Fuel Management and AI Applications*
 
-**In-core fuel management workbench** for the linear reactivity model, power-sharing nodal solvers
-and genetic-algorithm loading-pattern optimization of pressurized water reactors.
+**Book author:** Dr. Erhan ŞENLİK
+**Thesis supervisor:** Prof. Dr. Mehmet Tombakoğlu
 
-**Dr. Erhan Şenlik · Prof. Dr. Mehmet Tombakoğlu** — Hacettepe University, Department of Nuclear Engineering
+This is a compiled-software review package for the fuel-management workbench and
+its university textbook. It is a **draft**, pending the final engineering,
+source, rights and PDF review with the author. The software implements
+reduced teaching models; its example results are not plant-qualified
+reactor predictions.
 
-<p align="center"><img src="images/core3d-power.png" width="100%" alt="3-D cut-away of the Almaraz-II core coloured by relative power"></p>
+![Fuel assemblies in the workbench](images/core3d-power.png)
 
-## Downloads
+## Book and reader programs
 
-| File | Platform |
-|---|---|
-| [`bin/hunem_rpm-linux-x86_64`](bin/hunem_rpm-linux-x86_64) | Linux x86-64 (glibc ≥ 2.28, X11 or Wayland) |
-| [`bin/hunem_rpm-windows-x86_64.exe`](bin/hunem_rpm-windows-x86_64.exe) | Windows 10/11 x86-64 |
-| [`docs/HUNEM_RPM-book.pdf`](docs/HUNEM_RPM-book.pdf) | Book: *In-Core Fuel Management with the Linear Reactivity Model — Theory, Solvers and the HUNEM_RPM Workbench* |
-| [`bin/SHA256SUMS`](bin/SHA256SUMS) | checksums |
+- [Draft textbook PDF](book/In_Core_Fuel_Management_and_AI_Applications_DRAFT.pdf)
+- [Python reader examples and input data](book/HUNEM_Reader_Examples_DRAFT.zip)
 
-No installation is needed. On Linux make the file executable first:
+The 255-page draft develops the fuel cycle, transport and diffusion theory,
+nodal methods, depletion, numerical methods, fuel management and AI
+applications. The reader archive contains 16 tested Python teaching
+programs, including a 17-case square-core AI screening study. Extract it
+and run `python3 book/editorial/verify_reader_programs.py` from its top
+directory. The extracted check passed 16/16 programs and 5/5 generated-data
+comparisons on the author's system. The AI study's five held-out patterns
+show a false-safe peak-power prediction; a surrogate result is not a core
+acceptance calculation.
 
-```bash
-chmod +x hunem_rpm-linux-x86_64
-./hunem_rpm-linux-x86_64
-```
+## Workbench binaries
 
-HUNEM_RPM prepares the input decks, runs the solvers (1DNodal, RPM, RPM-Genetic, RPM-Hex) on the
-local computer or on a remote host over SSH, monitors them and visualises the results. The solvers
-are separate programs and are not distributed here.
+| Package | Platform | Current check |
+| --- | --- | --- |
+| [HUNEM_RPM_Linux_x86_64_DRAFT.zip](downloads/HUNEM_RPM_Linux_x86_64_DRAFT.zip) | Linux x86-64, glibc 2.28+ | Headless commands and solver integrations ran on TRUBA. |
+| [HUNEM_RPM_macOS_x86_64_DRAFT.zip](downloads/HUNEM_RPM_macOS_x86_64_DRAFT.zip) | macOS x86-64 | Local launch and example checks passed. |
+| [HUNEM_RPM_Windows_x86_64_DRAFT.zip](downloads/HUNEM_RPM_Windows_x86_64_DRAFT.zip) | Windows x86-64 | Cross-compiled; no Windows host execution yet. |
 
-## The workbench
+The workbench writes inputs, starts configured external solvers and reads
+their outputs. A binary must match the host operating system. For remote
+TRUBA work, configure an authorized SSH run root and obey the cluster's
+scheduling policy.
 
-<p align="center"><img src="images/welcome.png" width="100%" alt="Main window"></p>
+## Numerical solver binaries
 
-Ribbon commands, a **Model Builder** tree, the **Settings** of the selected node, dockable
-**Graphics / 3D Core / Plots / Results / Input Files** panels and **Messages / Problems / Progress**
-below — the layout of engineering workbenches.
+| Package | Included executables | Current check |
+| --- | --- | --- |
+| [Reviewed Linux slab and square solvers](downloads/HUNEM_RPM_reviewed_solvers_Linux_x86_64_DRAFT.zip) | `1dNodal`, `rpm` | Direct and HUNEM_RPM runs passed on TRUBA; reduced-model numerical outputs agreed with the reviewed macOS cases. |
+| [Reviewed macOS slab and square solvers](downloads/HUNEM_RPM_reviewed_solvers_macOS_x86_64_DRAFT.zip) | `1dNodal`, `rpm` | Local reviewed cases passed; compatible GNU Fortran runtime required. |
+| [Linux genetic solvers](downloads/HUNEM_RPM_GA_Linux_x86_64_DRAFT.zip) | Standard, antithetic walk, antithetic initialization | Each completed a short HUNEM_RPM integration run on TRUBA; full optimization and plant validation remain open. |
+| [Linux RPM-Hex solver](downloads/HUNEM_RPM_Hex_Linux_x86_64_DRAFT.zip) | `rpmhex` | HUNEM_RPM parsed a completed teaching run; its 31.129272% power-map RMS mismatch is an output, not a validated plant state. |
 
-### Interactive loading-pattern editor
-Paint fuel with the mouse, pick with a right click, inspect a node with Ctrl+click, zoom and pan.
-The inventory, enrichment and burnable-absorber totals update while you edit; the full-core view
-unfolds the 1/8 symmetry and highlights all symmetric copies of the hovered position.
+The genetic executables contain NVIDIA HPC SDK 23.11 runtime components.
+The [NVIDIA software agreement](https://docs.nvidia.com/hpc-sdk/archive/23.11/eula/index.html)
+governs those components separately from the project MIT license and sets
+distribution and export conditions. The GNU Fortran solver archives require
+compatible system runtime libraries; their README files name them. Package
+README and license files must accompany each executable.
 
-<p align="center"><img src="images/square-editor.png" width="49%" alt="Octant editor"> <img src="images/square-fullcore.png" width="49%" alt="Full-core view"></p>
+The MCNP and Serpent input decks in the reader archive are teaching inputs.
+Their executables and nuclear-data libraries are not supplied. A reader who
+has the required software license and compatible data may run the decks in
+their own installation. No licensed MCNP or Serpent calculation is claimed
+in the book.
 
-### 3-D cut-away of the reactor
-17×17 assemblies with rod lattice, spacer grids and nozzles, the core baffle, support plate, thermal
-shield, core barrel and the pressure vessel with heads, flange and loop nozzles. Colour by fuel type,
-enrichment, power (with axial shape) or burnup; orbit, zoom and hide components.
-
-<p align="center"><img src="images/core3d.png" width="49%" alt="3-D view by fuel type"> <img src="images/core3d-dark.png" width="49%" alt="3-D view, dark theme"></p>
-
-### Results and plots
-Depletion states and genetic-algorithm generations can be animated; all plots zoom, pan and report
-values under the cursor, and tables export to CSV.
-
-<p align="center"><img src="images/square-plots.png" width="49%" alt="Depletion plots"> <img src="images/ga-plots.png" width="49%" alt="GA convergence"></p>
-
-### Validation with physics-based explanations
-Inputs are checked continuously: inventories that cannot be placed with octant symmetry, objective
-weights that reward short cycles, power inputs outside the validity range of the assembly data, and
-more.
-
-<p align="center"><img src="images/ga-objective.png" width="49%" alt="Objective with warning"> <img src="images/problems.png" width="49%" alt="Problems panel"></p>
-
-### Worked examples and other geometries
-Every worked example of the book is a template. A hexagonal VVER-1000 sector compares calculated and
-measured assembly power.
-
-<p align="center"><img src="images/templates.png" width="49%" alt="Template gallery"> <img src="images/hex-plots.png" width="49%" alt="VVER-1000 comparison"></p>
-
-## Command line
-
-```text
-hunem_rpm [PROJECT.hunem]                     open the workbench
-hunem_rpm --demo OUT.hunem                    write a project with all worked examples
-hunem_rpm --validate PROJECT.hunem            check every model
-hunem_rpm --deck PROJECT.hunem MODEL DIR      write the input deck of a model
-hunem_rpm --run PROJECT.hunem MODEL [DIR]     run a model with its configured solver
-```
-
-## The book
-
-[`docs/HUNEM_RPM-book.pdf`](docs/HUNEM_RPM-book.pdf) covers one-and-a-half-group diffusion, the linear
-reactivity model, power-sharing nodal equations, boron search and depletion, surrogate assembly data
-and their validity domain, genetic-algorithm optimization and the pitfalls of objective functions,
-the software, worked examples and the verification of the codes.
-
-## License
-
-The HUNEM_RPM binaries are distributed under the MIT License — see [LICENSE](LICENSE).
+No Fortran, C or Rust source code is included. The original Python teaching
+programs are included for readers. See [SHA256SUMS](SHA256SUMS) for exact file
+identities and [LICENSE](LICENSE) for the project-authored software notice.
