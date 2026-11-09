@@ -17,18 +17,20 @@ reactor predictions.
 - [Python reader examples and input data](book/HUNEM_Reader_Examples_DRAFT.zip)
 - [Current PDF visual check and its limits](book/PDF_VISUAL_QA_2026-11-10.md)
 
-The 266-page draft develops the fuel cycle, transport and diffusion theory,
+The 267-page draft develops the fuel cycle, transport and diffusion theory,
 nodal methods, depletion, numerical methods, fuel management and AI
-applications. The reader archive contains 18 tested Python teaching
+applications. The reader archive contains 19 tested Python teaching
 programs, including a 17-case square-core AI screening study. Extract it
 and run `python3 book/editorial/verify_reader_programs.py` from its top
 directory. Follow the archive README's `uv` setup first; the pinned NumPy
 dependency needs network access on its first run. The extracted check passed
-18/18 programs and 5/5 generated-data
+19/19 programs and 5/5 generated-data
 comparisons on the author's system. The new transient pellet example checks
 shell energy conservation across three time methods. The AI study's five held-out patterns
 show a false-safe peak-power prediction; a surrogate result is not a core
 acceptance calculation.
+The transport chapter also includes a runnable two-bin example showing why a
+fixed group speed can miss a neutron-density change during a spectral shift.
 
 ## Workbench binaries
 
