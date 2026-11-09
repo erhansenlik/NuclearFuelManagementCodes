@@ -16,7 +16,7 @@ reactor predictions.
 - [Draft textbook PDF](book/In_Core_Fuel_Management_and_AI_Applications_DRAFT.pdf)
 - [Python reader examples and input data](book/HUNEM_Reader_Examples_DRAFT.zip)
 
-The 261-page draft develops the fuel cycle, transport and diffusion theory,
+The 262-page draft develops the fuel cycle, transport and diffusion theory,
 nodal methods, depletion, numerical methods, fuel management and AI
 applications. The reader archive contains 17 tested Python teaching
 programs, including a 17-case square-core AI screening study. Extract it
@@ -56,6 +56,8 @@ The included README names the complete set. They do not contain NVIDIA HPC SDK
 runtime components. Package README and license files must accompany each executable.
 
 The MCNP and Serpent input decks in the reader archive are teaching inputs.
+The bundled MCNP output-format fixture is constructed, and the book's F4
+volume-conversion example uses an explicitly assumed reaction rate.
 Their executables and nuclear-data libraries are not supplied. A reader who
 has the required software license and compatible data may run the decks in
 their own installation. No licensed MCNP or Serpent calculation is claimed
