@@ -16,6 +16,8 @@ reactor predictions.
 - [Draft textbook PDF](book/In_Core_Fuel_Management_and_AI_Applications_DRAFT.pdf)
 - [Python reader examples and input data](book/HUNEM_Reader_Examples_DRAFT.zip)
 - [Current PDF visual check and its limits](book/PDF_VISUAL_QA_2026-11-10.md)
+- [Lamarsh citation check](book/editorial/LAMARSH_CITATION_AUDIT_2026-11-10.md)
+- [Current 12-source exact-text screen](book/editorial/FULL_TEXT_EXACT_MATCH_AUDIT_2026-11-10.json)
 
 The 267-page draft develops the fuel cycle, transport and diffusion theory,
 nodal methods, depletion, numerical methods, fuel management and AI

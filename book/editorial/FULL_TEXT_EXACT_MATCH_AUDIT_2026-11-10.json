@@ -1,0 +1,116 @@
+{
+  "date": "2026-11-10",
+  "book_pdf_sha256": "83a1f70472d0b36f157dc50d905ab428521e17e5ee52b88ef0acadf27b1e1984",
+  "scope": "PDF physical pages 1-262; bibliography begins on page 263. Exact normalized 8- and 12-word English-letter windows, words at least two letters; 12 source PDFs. Text-only screen; not a plagiarism or rights determination.",
+  "body_words": 77486,
+  "results": [
+    {
+      "source": "ML12045A003.pdf",
+      "sha256": "260929d5e1449ba054c535fa86792ca6d50d7964d93b52ade0d78b778f263db7",
+      "source_words": 12038,
+      "matches_8": 0,
+      "samples_8": [],
+      "matches_12": 0,
+      "samples_12": []
+    },
+    {
+      "source": "NuclearPowerPlants.pdf",
+      "sha256": "c9bc49cfd7fca1c3264967ead03ea7d4927d0d6832fb68c374a7465388ec4488",
+      "source_words": 20515,
+      "matches_8": 0,
+      "samples_8": [],
+      "matches_12": 0,
+      "samples_12": []
+    },
+    {
+      "source": "Nuclear_Fuel_Management.pdf",
+      "sha256": "2b8aa8a618df349fd1b7c34df7c66c539143301cdc259af0cfcaacc49adc2f0e",
+      "source_words": 813,
+      "matches_8": 0,
+      "samples_8": [],
+      "matches_12": 0,
+      "samples_12": []
+    },
+    {
+      "source": "PUB2024_web.pdf",
+      "sha256": "0d2de82035d0c72cbbba50c311a570a4bf22d7d4025a36d89f10ef9a8b397657",
+      "source_words": 21123,
+      "matches_8": 0,
+      "samples_8": [],
+      "matches_12": 0,
+      "samples_12": []
+    },
+    {
+      "source": "nuclear-fuel-cycle.pdf",
+      "sha256": "e7e53c7ab69379c4b0c4fafd10b068f603bfd6031586b59cf3d70ae817106282",
+      "source_words": 1603,
+      "matches_8": 0,
+      "samples_8": [],
+      "matches_12": 0,
+      "samples_12": []
+    },
+    {
+      "source": "tid-26711-p1.pdf",
+      "sha256": "3f5d8d0648a89b212daec238ddddab9c303435c2a856b8d5daeedd744670503d",
+      "source_words": 365400,
+      "matches_8": 0,
+      "samples_8": [],
+      "matches_12": 0,
+      "samples_12": []
+    },
+    {
+      "source": "lamarsh_baratta-introduction_to_nuclear_engineering_textbook_3rd_edition.pdf",
+      "sha256": "20742da8d4ee1e54f54eaa67027a3d8327541558d9a1e9e9d57afff3318dcf02",
+      "source_words": 210295,
+      "matches_8": 0,
+      "samples_8": [],
+      "matches_12": 0,
+      "samples_12": []
+    },
+    {
+      "source": "hunem_ai_primary.pdf",
+      "sha256": "452b3a0acd9a0690257ff454e1f4f38ea62599aa27cc3e9abaa51d859a0aa3b8",
+      "source_words": 33826,
+      "matches_8": 0,
+      "samples_8": [],
+      "matches_12": 0,
+      "samples_12": []
+    },
+    {
+      "source": "hunem_medical_primary.pdf",
+      "sha256": "a3e6f1031be70ef37f0f3a9c9a2a67f43259199c45492e7fe43cb90aa49e76e6",
+      "source_words": 12769,
+      "matches_8": 0,
+      "samples_8": [],
+      "matches_12": 0,
+      "samples_12": []
+    },
+    {
+      "source": "hunem_thermal_primary.pdf",
+      "sha256": "e84f074b1d428a8b9facd68e9419f2f4362ef8043f3113d31ed45ddfcb46a893",
+      "source_words": 57819,
+      "matches_8": 0,
+      "samples_8": [],
+      "matches_12": 0,
+      "samples_12": []
+    },
+    {
+      "source": "hunem_wide_primary.pdf",
+      "sha256": "d0a96fcdaa8a280149eb02b9ca0e4f8ac89f27cd6e488bfa74696cfef3d13a11",
+      "source_words": 35216,
+      "matches_8": 0,
+      "samples_8": [],
+      "matches_12": 0,
+      "samples_12": []
+    },
+    {
+      "source": "hunem_eymard_1997_preprint.pdf",
+      "sha256": "a81d604874107b6a08e6220a4b169083a84dd019ca6516d2576bed081add8be3",
+      "source_words": 80089,
+      "matches_8": 0,
+      "samples_8": [],
+      "matches_12": 0,
+      "samples_12": []
+    }
+  ]
+}

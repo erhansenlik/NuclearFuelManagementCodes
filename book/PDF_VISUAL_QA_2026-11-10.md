@@ -2,7 +2,7 @@
 
 Current checked file: `book/In_Core_Fuel_Management_and_AI_Applications_DRAFT.pdf`
 
-SHA-256: `899b083bd7bb088b18ed44cff8f519972ae115fabb42693d2c17bbacd8a46f01`
+SHA-256: `83a1f70472d0b36f157dc50d905ab428521e17e5ee52b88ef0acadf27b1e1984`
 
 Extent: 267 physical A4 pages.
 
@@ -23,12 +23,20 @@ schematic and full code listing. The source listing was reformatted after an
 initial line-wrap defect; the final rendered listing has no observed cut-off
 line.
 
-The present 267-page draft adds the group-speed and neutron-density example.
+The preceding 267-page draft (SHA-256
+`899b083bd7bb088b18ed44cff8f519972ae115fabb42693d2c17bbacd8a46f01`)
+added the group-speed and neutron-density example.
 Physical pages 109--112 were opened individually at 1100 pixels; the new
 two-line equation and complete Python listing have no observed cut-off line.
-All 267 pages were rendered at 400 pixels and no dark content touched the
+All 267 pages of that preceding draft were rendered at 400 pixels and no dark content touched the
 outer five-pixel strip. The final build log has no `Overfull`, undefined
 reference/citation, LaTeX error or fatal-error entry.
+
+The current 267-page PDF changes the Lamarsh bibliography entry to include
+Section 8.4. Physical page 264 was rendered at 1200 pixels and inspected; the
+entry is complete and readable. The current build log has no `Overfull`,
+undefined reference/citation, LaTeX error or fatal-error entry. A full-page
+edge scan was not rerun for this bibliography-only edit.
 
 The present PDF has not received a full-resolution visual reading of
 all 267 pages. The edge scan detects gross clipping, not internal cropping or
