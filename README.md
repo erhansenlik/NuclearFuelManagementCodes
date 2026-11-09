@@ -45,15 +45,13 @@ scheduling policy.
 | --- | --- | --- |
 | [Reviewed Linux slab and square solvers](downloads/HUNEM_RPM_reviewed_solvers_Linux_x86_64_DRAFT.zip) | `1dNodal`, `rpm` | Direct and HUNEM_RPM runs passed on TRUBA; reduced-model numerical outputs agreed with the reviewed macOS cases. |
 | [Reviewed macOS slab and square solvers](downloads/HUNEM_RPM_reviewed_solvers_macOS_x86_64_DRAFT.zip) | `1dNodal`, `rpm` | Local reviewed cases passed; compatible GNU Fortran runtime required. |
-| [Linux genetic solvers](downloads/HUNEM_RPM_GA_Linux_x86_64_DRAFT.zip) | Standard, antithetic walk, antithetic initialization | Each completed a short HUNEM_RPM integration run on TRUBA; full optimization and plant validation remain open. |
+| [Linux genetic solvers](downloads/HUNEM_RPM_GA_Linux_x86_64_DRAFT.zip) | Standard, antithetic walk, antithetic initialization | GNU Fortran 11.3.1 builds; each completed a two-iteration HUNEM_RPM run on TRUBA. Full optimization and plant validation remain open. |
 | [Linux RPM-Hex solver](downloads/HUNEM_RPM_Hex_Linux_x86_64_DRAFT.zip) | `rpmhex` | HUNEM_RPM parsed a completed teaching run; its 31.129272% power-map RMS mismatch is an output, not a validated plant state. |
 
-The genetic executables contain NVIDIA HPC SDK 23.11 runtime components.
-The [NVIDIA software agreement](https://docs.nvidia.com/hpc-sdk/archive/23.11/eula/index.html)
-governs those components separately from the project MIT license and sets
-distribution and export conditions. The GNU Fortran solver archives require
-compatible system runtime libraries; their README files name them. Package
-README and license files must accompany each executable.
+The genetic executables in this archive use GNU Fortran and require compatible
+system runtime libraries, including `libgfortran.so.5` and `libquadmath.so.0`.
+The included README names the complete set. They do not contain NVIDIA HPC SDK
+runtime components. Package README and license files must accompany each executable.
 
 The MCNP and Serpent input decks in the reader archive are teaching inputs.
 Their executables and nuclear-data libraries are not supplied. A reader who
