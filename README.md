@@ -16,9 +16,9 @@ reactor predictions.
 - [Draft textbook PDF](book/In_Core_Fuel_Management_and_AI_Applications_DRAFT.pdf)
 - [Python reader examples and input data](book/HUNEM_Reader_Examples_DRAFT.zip)
 
-The 255-page draft develops the fuel cycle, transport and diffusion theory,
+The 256-page draft develops the fuel cycle, transport and diffusion theory,
 nodal methods, depletion, numerical methods, fuel management and AI
-applications. The reader archive contains 16 tested Python teaching
+applications. The reader archive contains 17 tested Python teaching
 programs, including a 17-case square-core AI screening study. Extract it
 and run `python3 book/editorial/verify_reader_programs.py` from its top
 directory. The extracted check passed 16/16 programs and 5/5 generated-data
