@@ -1,7 +1,7 @@
 {
   "date": "2026-11-10",
   "book_pdf_sha256": "c5dbab3b136f379809419b57c2a12715dec7baa112fd32aeed55c1a8fb01fc25",
-  "scope": "PDF physical pages 1-262; bibliography begins on page 263. Exact normalized 8- and 12-word English-letter windows, words at least two letters; 12 source PDFs. Text-only screen; not a plagiarism or rights determination.",
+  "scope": "PDF physical pages 1-262; bibliography begins on page 263. Exact normalized 8- and 12-word English-letter windows, words at least two letters; 13 source PDFs. Text-only screen; not a plagiarism or rights determination.",
   "body_words": 77486,
   "results": [
     {
@@ -107,6 +107,15 @@
       "source": "hunem_eymard_1997_preprint.pdf",
       "sha256": "a81d604874107b6a08e6220a4b169083a84dd019ca6516d2576bed081add8be3",
       "source_words": 80089,
+      "matches_8": 0,
+      "samples_8": [],
+      "matches_12": 0,
+      "samples_12": []
+    },
+    {
+      "source": "Bell and Glasstone 1970 UNT archival PDF (4074688.pdf)",
+      "sha256": "e817815ec0accd973e60bb32823f434ed68007f578320a79e608d145ea2ab8eb",
+      "source_words": 185219,
       "matches_8": 0,
       "samples_8": [],
       "matches_12": 0,
