@@ -21,7 +21,9 @@ nodal methods, depletion, numerical methods, fuel management and AI
 applications. The reader archive contains 17 tested Python teaching
 programs, including a 17-case square-core AI screening study. Extract it
 and run `python3 book/editorial/verify_reader_programs.py` from its top
-directory. The extracted check passed 16/16 programs and 5/5 generated-data
+directory. Follow the archive README's `uv` setup first; the pinned NumPy
+dependency needs network access on its first run. The extracted check passed
+17/17 programs and 5/5 generated-data
 comparisons on the author's system. The AI study's five held-out patterns
 show a false-safe peak-power prediction; a surrogate result is not a core
 acceptance calculation.
