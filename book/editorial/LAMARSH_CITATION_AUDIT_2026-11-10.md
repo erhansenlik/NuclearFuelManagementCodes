@@ -4,7 +4,7 @@ Source: user-supplied *Introduction to Nuclear Engineering*, third edition,
 801 physical pages, SHA-256
 `20742da8d4ee1e54f54eaa67027a3d8327541558d9a1e9e9d57afff3318dcf02`.
 The checked 267-page draft PDF has SHA-256
-`83a1f70472d0b36f157dc50d905ab428521e17e5ee52b88ef0acadf27b1e1984`.
+`c5dbab3b136f379809419b57c2a12715dec7baa112fd32aeed55c1a8fb01fc25`.
 Source page numbers below are physical PDF pages. This record summarizes checks;
 it contains no reproduced source passages or figures.
 

@@ -2,7 +2,7 @@
 
 Current checked file: `book/In_Core_Fuel_Management_and_AI_Applications_DRAFT.pdf`
 
-SHA-256: `83a1f70472d0b36f157dc50d905ab428521e17e5ee52b88ef0acadf27b1e1984`
+SHA-256: `c5dbab3b136f379809419b57c2a12715dec7baa112fd32aeed55c1a8fb01fc25`
 
 Extent: 267 physical A4 pages.
 
@@ -32,11 +32,21 @@ All 267 pages of that preceding draft were rendered at 400 pixels and no dark co
 outer five-pixel strip. The final build log has no `Overfull`, undefined
 reference/citation, LaTeX error or fatal-error entry.
 
-The current 267-page PDF changes the Lamarsh bibliography entry to include
-Section 8.4. Physical page 264 was rendered at 1200 pixels and inspected; the
-entry is complete and readable. The current build log has no `Overfull`,
+The preceding PDF (SHA-256
+`83a1f70472d0b36f157dc50d905ab428521e17e5ee52b88ef0acadf27b1e1984`)
+changed the Lamarsh bibliography entry to include Section 8.4. Physical page
+264 was rendered at 1200 pixels and inspected; the entry was complete and
+readable.
+
+The current 267-page PDF corrects the crop on physical page 201, Figure 19.8:
+the problem column now shows three complete messages and no partial adjacent
+column. This page was rendered at 1400 pixels and inspected. All 16 physical
+pages containing embedded raster images (1, 174, 195--207, 218) were also
+rendered at 1400 pixels and inspected for gross image cropping and page-edge
+loss. This inspection does not establish fine-label legibility at print size
+or review vector drawings on every page. The current build log has no `Overfull`,
 undefined reference/citation, LaTeX error or fatal-error entry. A full-page
-edge scan was not rerun for this bibliography-only edit.
+edge scan was not rerun for this crop edit.
 
 The present PDF has not received a full-resolution visual reading of
 all 267 pages. The edge scan detects gross clipping, not internal cropping or
