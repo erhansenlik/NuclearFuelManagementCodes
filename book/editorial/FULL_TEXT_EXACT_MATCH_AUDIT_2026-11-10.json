@@ -1,8 +1,8 @@
 {
   "date": "2026-11-10",
-  "book_pdf_sha256": "c5dbab3b136f379809419b57c2a12715dec7baa112fd32aeed55c1a8fb01fc25",
-  "scope": "PDF physical pages 1-262; bibliography begins on page 263. Exact normalized 8- and 12-word English-letter windows, words at least two letters; 13 source PDFs. Text-only screen; not a plagiarism or rights determination.",
-  "body_words": 77486,
+  "book_pdf_sha256": "3743d13f6fc431224344748c6924c3e490c193c5d0e976053018a344870cff16",
+  "scope": "PDF physical pages 1-264; bibliography begins on page 265. Exact normalized 8- and 12-word English-letter windows, words at least two letters; 13 source PDFs. Text-only screen; not a plagiarism or rights determination.",
+  "body_words": 77870,
   "results": [
     {
       "source": "ML12045A003.pdf",
@@ -113,7 +113,7 @@
       "samples_12": []
     },
     {
-      "source": "Bell and Glasstone 1970 UNT archival PDF (4074688.pdf)",
+      "source": "hunem_bell_glastone_1970.pdf",
       "sha256": "e817815ec0accd973e60bb32823f434ed68007f578320a79e608d145ea2ab8eb",
       "source_words": 185219,
       "matches_8": 0,

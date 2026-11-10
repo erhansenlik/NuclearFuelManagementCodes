@@ -2,9 +2,9 @@
 
 Current checked file: `book/In_Core_Fuel_Management_and_AI_Applications_DRAFT.pdf`
 
-SHA-256: `c5dbab3b136f379809419b57c2a12715dec7baa112fd32aeed55c1a8fb01fc25`
+SHA-256: `3743d13f6fc431224344748c6924c3e490c193c5d0e976053018a344870cff16`
 
-Extent: 267 physical A4 pages.
+Extent: 269 physical A4 pages.
 
 The preceding 262-page draft (SHA-256
 `b1305768e6477c519abae22fc0797067c1479d27ea39a73c163b680ad9c5b834`)
@@ -38,7 +38,7 @@ changed the Lamarsh bibliography entry to include Section 8.4. Physical page
 264 was rendered at 1200 pixels and inspected; the entry was complete and
 readable.
 
-The current 267-page PDF corrects the crop on physical page 201, Figure 19.8:
+The preceding 267-page PDF (SHA-256 `c5dbab3b136f379809419b57c2a12715dec7baa112fd32aeed55c1a8fb01fc25`) corrects the crop on physical page 201, Figure 19.8:
 the problem column now shows three complete messages and no partial adjacent
 column. This page was rendered at 1400 pixels and inspected. All 16 physical
 pages containing embedded raster images (1, 174, 195--207, 218) were also
@@ -48,8 +48,16 @@ or review vector drawings on every page. The current build log has no `Overfull`
 undefined reference/citation, LaTeX error or fatal-error entry. A full-page
 edge scan was not rerun for this crop edit.
 
+The current 269-page PDF adds a three-state post-discharge cooling example.
+Physical pages 67--68 were rendered at 1400 pixels and inspected after the
+new derivation was typeset. The updated code listing on physical pages
+78--79 was rendered at 1400 pixels and checked for readable, uncut lines;
+PDF text extraction preserves the Python line breaks. The current build log
+has no `Overfull`, undefined reference/citation, LaTeX error or fatal-error
+entry. No full-page edge scan was rerun for the two added pages.
+
 The present PDF has not received a full-resolution visual reading of
-all 267 pages. The edge scan detects gross clipping, not internal cropping or
+all 269 pages. The edge scan detects gross clipping, not internal cropping or
 small-label legibility. Neither visual pass establishes numerical correctness,
 source support, image rights or final editorial acceptance. The PDF remains a
 draft for author review.

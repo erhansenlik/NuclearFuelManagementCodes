@@ -20,7 +20,7 @@ reactor predictions.
 - [Current 13-source exact-text screen](book/editorial/FULL_TEXT_EXACT_MATCH_AUDIT_2026-11-10.json)
 - [Source-to-claim review ledger and open items](book/editorial/ATIF_IDDIA_KONTROLU.csv)
 
-The 267-page draft develops the fuel cycle, transport and diffusion theory,
+The 269-page draft develops the fuel cycle, transport and diffusion theory,
 nodal methods, depletion, numerical methods, fuel management and AI
 applications. The reader archive contains 19 tested Python teaching
 programs, including a 17-case square-core AI screening study. Extract it
@@ -34,6 +34,8 @@ show a false-safe peak-power prediction; a surrogate result is not a core
 acceptance calculation.
 The transport chapter also includes a runnable two-bin example showing why a
 fixed group speed can miss a neutron-density change during a spectral shift.
+The fuel-cycle chapter now derives a post-discharge parent-daughter cooling
+chain and checks its heat output with an independently integrated Python example.
 
 ## Workbench binaries
 
