@@ -2,9 +2,9 @@
 
 Current checked file: `book/In_Core_Fuel_Management_and_AI_Applications_DRAFT.pdf`
 
-SHA-256: `3743d13f6fc431224344748c6924c3e490c193c5d0e976053018a344870cff16`
+SHA-256: `6af95065db7fbe6e7e4bb28d5759dee396a3f7dfc6028933c7ed98cbeab795e9`
 
-Extent: 269 physical A4 pages.
+Extent: 270 physical A4 pages.
 
 The preceding 262-page draft (SHA-256
 `b1305768e6477c519abae22fc0797067c1479d27ea39a73c163b680ad9c5b834`)
@@ -48,7 +48,7 @@ or review vector drawings on every page. The current build log has no `Overfull`
 undefined reference/citation, LaTeX error or fatal-error entry. A full-page
 edge scan was not rerun for this crop edit.
 
-The current 269-page PDF adds a three-state post-discharge cooling example.
+The preceding 269-page PDF (SHA-256 `3743d13f6fc431224344748c6924c3e490c193c5d0e976053018a344870cff16`) added a three-state post-discharge cooling example.
 Physical pages 67--68 were rendered at 1400 pixels and inspected after the
 new derivation was typeset. The updated code listing on physical pages
 78--79 was rendered at 1400 pixels and checked for readable, uncut lines;
@@ -56,8 +56,16 @@ PDF text extraction preserves the Python line breaks. The current build log
 has no `Overfull`, undefined reference/citation, LaTeX error or fatal-error
 entry. No full-page edge scan was rerun for the two added pages.
 
+The current 270-page PDF adds the cumulative conversion derivation and worked
+atom-balance check. The conversion example on physical pages 72--73 and the updated code-listing
+page 79 were rendered at 1500 pixels and inspected. After one wording change,
+final page 72 was rendered again at 1200 pixels; equations, continuation
+and code remain readable with no observed cut-off line. The current build log has no `Overfull`,
+undefined reference/citation, LaTeX error or fatal-error entry. No complete
+270-page visual sweep was performed for this edit.
+
 The present PDF has not received a full-resolution visual reading of
-all 269 pages. The edge scan detects gross clipping, not internal cropping or
+all 270 pages. The edge scan detects gross clipping, not internal cropping or
 small-label legibility. Neither visual pass establishes numerical correctness,
 source support, image rights or final editorial acceptance. The PDF remains a
 draft for author review.

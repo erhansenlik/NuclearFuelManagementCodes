@@ -1,8 +1,8 @@
 {
   "date": "2026-11-10",
-  "book_pdf_sha256": "3743d13f6fc431224344748c6924c3e490c193c5d0e976053018a344870cff16",
-  "scope": "PDF physical pages 1-264; bibliography begins on page 265. Exact normalized 8- and 12-word English-letter windows, words at least two letters; 13 source PDFs. Text-only screen; not a plagiarism or rights determination.",
-  "body_words": 77870,
+  "book_pdf_sha256": "6af95065db7fbe6e7e4bb28d5759dee396a3f7dfc6028933c7ed98cbeab795e9",
+  "scope": "PDF physical pages 1-265; bibliography begins on page 266. Exact normalized 8- and 12-word English-letter windows, words at least two letters; 13 source PDFs. Text-only screen; not a plagiarism or rights determination.",
+  "body_words": 78136,
   "results": [
     {
       "source": "ML12045A003.pdf",
