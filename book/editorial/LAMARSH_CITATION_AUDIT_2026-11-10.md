@@ -3,8 +3,8 @@
 Source: user-supplied *Introduction to Nuclear Engineering*, third edition,
 801 physical pages, SHA-256
 `20742da8d4ee1e54f54eaa67027a3d8327541558d9a1e9e9d57afff3318dcf02`.
-The checked 270-page draft PDF has SHA-256
-`6af95065db7fbe6e7e4bb28d5759dee396a3f7dfc6028933c7ed98cbeab795e9`.
+The checked 271-page draft PDF has SHA-256
+`661e4c38a13cddc3c4dc58c2055a94f93b4fe2ba2fbc8f353dcfabac0e653a5e`.
 Source page numbers below are physical PDF pages. This record summarizes checks;
 it contains no reproduced source passages or figures.
 
@@ -23,7 +23,7 @@ it contains no reproduced source passages or figures.
 
 All ten current Lamarsh citation points were checked at the limited scope
 described above. The bibliography now includes Section 8.4. The current book
-body (physical pp. 1–265) had zero normalized eight- and twelve-word exact
+body (physical pp. 1–266) had zero normalized eight- and twelve-word exact
 matches against the 801-page source in the thirteen-source screen recorded in
 `FULL_TEXT_EXACT_MATCH_AUDIT_2026-11-10.json`.
 

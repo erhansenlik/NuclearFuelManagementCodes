@@ -20,7 +20,7 @@ reactor predictions.
 - [Current 13-source exact-text screen](book/editorial/FULL_TEXT_EXACT_MATCH_AUDIT_2026-11-10.json)
 - [Source-to-claim review ledger and open items](book/editorial/ATIF_IDDIA_KONTROLU.csv)
 
-The 270-page draft develops the fuel cycle, transport and diffusion theory,
+The 271-page draft develops the fuel cycle, transport and diffusion theory,
 nodal methods, depletion, numerical methods, fuel management and AI
 applications. The reader archive contains 19 tested Python teaching
 programs, including a 17-case square-core AI screening study. Extract it
@@ -74,6 +74,8 @@ has the required software license and compatible data may run the decks in
 their own installation. No licensed MCNP or Serpent calculation is claimed
 in the book.
 
-No Fortran, C or Rust source code is included. The original Python teaching
+No Fortran, C or Rust source code is included. A check of the fetched main-branch
+history and all 16 historical ZIP blobs found no files with those source
+extensions inside the repository or archives. The original Python teaching
 programs are included for readers. See [SHA256SUMS](SHA256SUMS) for exact file
 identities and [LICENSE](LICENSE) for the project-authored software notice.
