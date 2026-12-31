@@ -1,6 +1,6 @@
-# Draft PDF visual check — 1 January 2027
+# PDF visual check — 1 January 2027
 
-Current checked file: `book/In_Core_Fuel_Management_and_AI_Applications_DRAFT.pdf`
+Current checked file: `book/In_Core_Fuel_Management_and_AI_Applications.pdf`
 
 SHA-256: `acbd2356f7dad94e3a2ba27c1f845f3205c5b5b683bedbd745d76274a569a295`
 
@@ -45,4 +45,6 @@ The build log has no `Overfull`, undefined reference/citation or LaTeX error.
 Contact-sheet viewing finds layout faults. It does not establish small-label
 legibility in print, numerical correctness, source support or image rights.
 The Lamarsh citation record of 10 November names the preceding PDF; the
-citations it covers are unchanged. The PDF remains a draft for author review.
+citations it covers are unchanged. The author
+released this file without the DRAFT label on 1 January 2027; its content is
+unchanged by the renaming.

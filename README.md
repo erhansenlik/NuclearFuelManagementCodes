@@ -3,9 +3,9 @@
 **Book author:** Dr. Erhan ŞENLİK
 **Thesis supervisor:** Prof. Dr. Mehmet Tombakoğlu
 
-This is a compiled-software review package for the fuel-management workbench and
-its university textbook. It is a **draft**, pending the final engineering,
-source, rights and PDF review with the author. The software implements
+This repository contains the university textbook and compiled software for its
+fuel-management workbench. The program packages keep `DRAFT` in their file
+names; the open checks are listed below. The software implements
 reduced teaching models; its example results are not plant-qualified
 reactor predictions.
 
@@ -16,14 +16,14 @@ reactor predictions.
 
 ## Book and reader programs
 
-- [Draft textbook PDF](book/In_Core_Fuel_Management_and_AI_Applications_DRAFT.pdf)
-- [Python reader examples and input data](book/HUNEM_Reader_Examples_DRAFT.zip)
+- [Textbook PDF](book/In_Core_Fuel_Management_and_AI_Applications.pdf)
+- [Python reader examples and input data](book/HUNEM_Reader_Examples.zip)
 - [Current PDF visual check and its limits](book/PDF_VISUAL_QA_2027-01-01.md)
 - [Lamarsh citation check, 10 November 2026](book/editorial/LAMARSH_CITATION_AUDIT_2026-11-10.md)
 - [Exact-text screen of the current PDF, 12 sources](book/editorial/FULL_TEXT_EXACT_MATCH_AUDIT_2027-01-01.json)
 - [Source-to-claim review ledger and open items](book/editorial/ATIF_IDDIA_KONTROLU.csv)
 
-The 271-page draft develops the fuel cycle, transport and diffusion theory,
+The 271-page book develops the fuel cycle, transport and diffusion theory,
 nodal methods, depletion, numerical methods, fuel management and AI
 applications. The reader archive contains 19 tested Python teaching
 programs, including a 17-case square-core AI screening study. Extract it
@@ -64,12 +64,13 @@ TÜBİTAK ULAKBİM, High Performance and Grid Computing Center (TRUBA resources)
 
 - No licensed MCNP or Serpent run and no plant-measurement validation exists.
 - The Windows workbench has not been run on a Windows computer.
-- Rights review is not finished. Open source-to-claim rows are listed in the
-  ledger. The original training data behind the assembly networks belong to
+- Open source-to-claim rows are listed in the ledger.
+- The book derives from the author's master's thesis. The author states that
+  the thesis permission text is held at Hacettepe University.
+- The original training data behind the assembly networks belong to
   the Department of Nuclear Engineering at Hacettepe University and are not
   included here. Anyone who wishes to use these data may request permission
   from Hacettepe University.
-- Final engineering and editorial acceptance by the author is pending.
 
 ## Numerical solver binaries
 
@@ -94,7 +95,7 @@ their own installation. No licensed MCNP or Serpent calculation is claimed
 in the book.
 
 No Fortran, C or Rust source code is included. A check of the fetched main-branch
-history and all 16 historical ZIP blobs found no files with those source
+history and all 17 historical ZIP blobs found no files with those source
 extensions inside the repository or archives. The original Python teaching
 programs are included for readers. See [SHA256SUMS](SHA256SUMS) for exact file
 identities and [LICENSE](LICENSE) for the project-authored software notice.
