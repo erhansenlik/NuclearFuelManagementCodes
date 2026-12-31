@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "book_pdf_sha256": "35621d366e433c53b7d1cf36fbb61688262fe90edbc29f8cdb1e37f83df575aa",
+  "book_pdf_sha256": "7a900be1fcb282520f61254615e3240ab3db633928d0af0322b28cd61d63fb4a",
   "scope": "PDF physical pages 1-266; bibliography begins on page 267. Exact normalized 8- and 12-word English-letter windows, words at least two letters. Text-only screen; not a plagiarism or rights determination.",
   "not_rescreened": [
     {
@@ -8,7 +8,7 @@
       "reason": "source PDF no longer on disk; the 2026-11-10 screen of the preceding draft (661e4c38...) found 0 matches. Body wording since then changed only as listed in PDF_VISUAL_QA_2027-01-01.md."
     }
   ],
-  "body_words": 78262,
+  "body_words": 78285,
   "results": [
     {
       "source": "ML12045A003.pdf",

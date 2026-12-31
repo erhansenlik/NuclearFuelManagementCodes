@@ -2,7 +2,7 @@
 
 Current checked file: `book/In_Core_Fuel_Management_and_AI_Applications_DRAFT.pdf`
 
-SHA-256: `35621d366e433c53b7d1cf36fbb61688262fe90edbc29f8cdb1e37f83df575aa`
+SHA-256: `7a900be1fcb282520f61254615e3240ab3db633928d0af0322b28cd61d63fb4a`
 
 Extent: 271 physical A4 pages. It replaces the 10 November draft
 (`661e4c38a13cddc3c4dc58c2055a94f93b4fe2ba2fbc8f353dcfabac0e653a5e`).
@@ -12,7 +12,8 @@ Extent: 271 physical A4 pages. It replaces the 10 November draft
 All 271 pages of the build that preceded the corrections below were rendered
 at 75 dpi and viewed in 46 contact sheets of six pages. After the corrections,
 the affected figure pages and the last List of Figures page (14, 39, 47, 94,
-107, 120, 136, 148, 154, 187) were rendered again and viewed. All 271 pages
+107, 120, 136, 148, 154, 187) were rendered again and viewed, as were pages
+16 and 262 after the acknowledgment and ownership edits. All 271 pages
 of the current file were rendered at 40 dpi and scanned: no dark content
 touches a page edge, and only page 18 (the verso before Part I) is blank.
 
@@ -20,6 +21,10 @@ touches a page edge, and only page 18 (the verso before Part I) is blank.
 
 - Preface: a note states that the Opus 5.6 model was used in preparing the
   book and that calculations and statements may contain errors.
+- Preface: the acknowledgment uses TRUBA's standard sentence.
+- Appendix D: the original training data of the assembly networks are stated to
+  belong to the Department of Nuclear Engineering at Hacettepe University. This
+  is the author's statement; no written document was reviewed.
 - Command options in running text were printed with one dash instead of two
   (`--with`, `--angles`, `--dt`, `--steps`, `--run`, `--demo`,
   `--fuel-cycle-case`, `--read-mcnp-flux`). They now print, and copy, as typed.

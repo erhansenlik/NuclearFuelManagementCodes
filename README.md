@@ -55,12 +55,19 @@ their outputs. A binary must match the host operating system. For remote
 TRUBA work, configure an authorized SSH run root and obey the cluster's
 scheduling policy.
 
+## Acknowledgment
+
+The numerical calculations reported in this book were partially performed at
+TÜBİTAK ULAKBİM, High Performance and Grid Computing Center (TRUBA resources).
+
 ## Open items
 
 - No licensed MCNP or Serpent run and no plant-measurement validation exists.
 - The Windows workbench has not been run on a Windows computer.
-- Rights review is not finished, including the original training data behind
-  the assembly networks. Open source-to-claim rows are listed in the ledger.
+- Rights review is not finished. Open source-to-claim rows are listed in the
+  ledger. The original training data behind the assembly networks belong to
+  the Department of Nuclear Engineering at Hacettepe University and are not
+  included here.
 - Final engineering and editorial acceptance by the author is pending.
 
 ## Numerical solver binaries
