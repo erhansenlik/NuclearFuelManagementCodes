@@ -4,8 +4,7 @@
 **Thesis supervisor:** Prof. Dr. Mehmet Tombakoğlu
 
 This repository contains the university textbook and compiled software for its
-fuel-management workbench. The program packages keep `DRAFT` in their file
-names; the open checks are listed below. The software implements
+fuel-management workbench. The open checks are listed below. The software implements
 reduced teaching models; its example results are not plant-qualified
 reactor predictions.
 
@@ -46,9 +45,9 @@ produced and consumed fissile atoms, with a checked Python calculation.
 
 | Package | Platform | Current check |
 | --- | --- | --- |
-| [HUNEM_RPM_Linux_x86_64_DRAFT.zip](downloads/HUNEM_RPM_Linux_x86_64_DRAFT.zip) | Linux x86-64, glibc 2.28+ | Headless commands and solver integrations ran on TRUBA. |
-| [HUNEM_RPM_macOS_x86_64_DRAFT.zip](downloads/HUNEM_RPM_macOS_x86_64_DRAFT.zip) | macOS x86-64 | Local launch and example checks passed. |
-| [HUNEM_RPM_Windows_x86_64_DRAFT.zip](downloads/HUNEM_RPM_Windows_x86_64_DRAFT.zip) | Windows x86-64 | Cross-compiled; no Windows host execution yet. |
+| [HUNEM_RPM_Linux_x86_64.zip](downloads/HUNEM_RPM_Linux_x86_64.zip) | Linux x86-64, glibc 2.28+ | Headless commands and solver integrations ran on TRUBA. |
+| [HUNEM_RPM_macOS_x86_64.zip](downloads/HUNEM_RPM_macOS_x86_64.zip) | macOS x86-64 | Local launch and example checks passed. |
+| [HUNEM_RPM_Windows_x86_64.zip](downloads/HUNEM_RPM_Windows_x86_64.zip) | Windows x86-64 | Cross-compiled; no Windows host execution yet. |
 
 The workbench writes inputs, starts configured external solvers and reads
 their outputs. A binary must match the host operating system. For remote
@@ -76,10 +75,10 @@ TÜBİTAK ULAKBİM, High Performance and Grid Computing Center (TRUBA resources)
 
 | Package | Included executables | Current check |
 | --- | --- | --- |
-| [Reviewed Linux slab and square solvers](downloads/HUNEM_RPM_reviewed_solvers_Linux_x86_64_DRAFT.zip) | `1dNodal`, `rpm` | Direct and HUNEM_RPM runs passed on TRUBA; reduced-model numerical outputs agreed with the reviewed macOS cases. |
-| [Reviewed macOS slab and square solvers](downloads/HUNEM_RPM_reviewed_solvers_macOS_x86_64_DRAFT.zip) | `1dNodal`, `rpm` | Local reviewed cases passed; compatible GNU Fortran runtime required. |
-| [Linux genetic solvers](downloads/HUNEM_RPM_GA_Linux_x86_64_DRAFT.zip) | Standard, antithetic walk, antithetic initialization | GNU Fortran 11.3.1 builds; each completed a two-iteration HUNEM_RPM run on TRUBA. Full optimization and plant validation remain open. |
-| [Linux RPM-Hex solver](downloads/HUNEM_RPM_Hex_Linux_x86_64_DRAFT.zip) | `rpmhex` | HUNEM_RPM parsed a completed teaching run; its 31.129272% power-map RMS mismatch is an output, not a validated plant state. The book's Figure 20.4 shows a different, archived run (38.9%). |
+| [Reviewed Linux slab and square solvers](downloads/HUNEM_RPM_reviewed_solvers_Linux_x86_64.zip) | `1dNodal`, `rpm` | Direct and HUNEM_RPM runs passed on TRUBA; reduced-model numerical outputs agreed with the reviewed macOS cases. |
+| [Reviewed macOS slab and square solvers](downloads/HUNEM_RPM_reviewed_solvers_macOS_x86_64.zip) | `1dNodal`, `rpm` | Local reviewed cases passed; compatible GNU Fortran runtime required. |
+| [Linux genetic solvers](downloads/HUNEM_RPM_GA_Linux_x86_64.zip) | Standard, antithetic walk, antithetic initialization | GNU Fortran 11.3.1 builds; each completed a two-iteration HUNEM_RPM run on TRUBA. Full optimization and plant validation remain open. |
+| [Linux RPM-Hex solver](downloads/HUNEM_RPM_Hex_Linux_x86_64.zip) | `rpmhex` | HUNEM_RPM parsed a completed teaching run; its 31.129272% power-map RMS mismatch is an output, not a validated plant state. The book's Figure 20.4 shows a different, archived run (38.9%). |
 
 The genetic executables in this archive use GNU Fortran and require compatible
 system runtime libraries, including `libgfortran.so.5` and `libquadmath.so.0`.
@@ -95,7 +94,7 @@ their own installation. No licensed MCNP or Serpent calculation is claimed
 in the book.
 
 No Fortran, C or Rust source code is included. A check of the fetched main-branch
-history and all 17 historical ZIP blobs found no files with those source
+history and all 24 historical ZIP blobs found no files with those source
 extensions inside the repository or archives. The original Python teaching
 programs are included for readers. See [SHA256SUMS](SHA256SUMS) for exact file
 identities and [LICENSE](LICENSE) for the project-authored software notice.
