@@ -1,8 +1,14 @@
 {
-  "date": "2026-11-10",
-  "book_pdf_sha256": "661e4c38a13cddc3c4dc58c2055a94f93b4fe2ba2fbc8f353dcfabac0e653a5e",
-  "scope": "PDF physical pages 1-266; bibliography begins on page 267. Exact normalized 8- and 12-word English-letter windows, words at least two letters; 13 source PDFs. Text-only screen; not a plagiarism or rights determination.",
-  "body_words": 78238,
+  "date": "2027-01-01",
+  "book_pdf_sha256": "35621d366e433c53b7d1cf36fbb61688262fe90edbc29f8cdb1e37f83df575aa",
+  "scope": "PDF physical pages 1-266; bibliography begins on page 267. Exact normalized 8- and 12-word English-letter windows, words at least two letters. Text-only screen; not a plagiarism or rights determination.",
+  "not_rescreened": [
+    {
+      "source": "hunem_bell_glastone_1970.pdf",
+      "reason": "source PDF no longer on disk; the 2026-11-10 screen of the preceding draft (661e4c38...) found 0 matches. Body wording since then changed only as listed in PDF_VISUAL_QA_2027-01-01.md."
+    }
+  ],
+  "body_words": 78262,
   "results": [
     {
       "source": "ML12045A003.pdf",
@@ -16,7 +22,7 @@
     {
       "source": "NuclearPowerPlants.pdf",
       "sha256": "c9bc49cfd7fca1c3264967ead03ea7d4927d0d6832fb68c374a7465388ec4488",
-      "source_words": 20515,
+      "source_words": 20510,
       "matches_8": 0,
       "samples_8": [],
       "matches_12": 0,
@@ -52,16 +58,7 @@
     {
       "source": "tid-26711-p1.pdf",
       "sha256": "3f5d8d0648a89b212daec238ddddab9c303435c2a856b8d5daeedd744670503d",
-      "source_words": 365400,
-      "matches_8": 0,
-      "samples_8": [],
-      "matches_12": 0,
-      "samples_12": []
-    },
-    {
-      "source": "lamarsh_baratta-introduction_to_nuclear_engineering_textbook_3rd_edition.pdf",
-      "sha256": "20742da8d4ee1e54f54eaa67027a3d8327541558d9a1e9e9d57afff3318dcf02",
-      "source_words": 210295,
+      "source_words": 365383,
       "matches_8": 0,
       "samples_8": [],
       "matches_12": 0,
@@ -113,9 +110,9 @@
       "samples_12": []
     },
     {
-      "source": "hunem_bell_glastone_1970.pdf",
-      "sha256": "e817815ec0accd973e60bb32823f434ed68007f578320a79e608d145ea2ab8eb",
-      "source_words": 185219,
+      "source": "lamarsh_baratta (archived extracted text; PDF not on disk)",
+      "sha256": "bb4dceb446d17c8274f81b52d5ac4593af0b6cc4d8b654d6763246d711ee9d66",
+      "source_words": 209683,
       "matches_8": 0,
       "samples_8": [],
       "matches_12": 0,

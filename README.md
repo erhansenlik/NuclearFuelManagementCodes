@@ -9,15 +9,18 @@ source, rights and PDF review with the author. The software implements
 reduced teaching models; its example results are not plant-qualified
 reactor predictions.
 
+> **Note to the reader.** The Opus 5.6 model was used in the preparation of
+> this book. There may be errors in the calculations and statements.
+
 ![Fuel assemblies in the workbench](images/core3d-power.png)
 
 ## Book and reader programs
 
 - [Draft textbook PDF](book/In_Core_Fuel_Management_and_AI_Applications_DRAFT.pdf)
 - [Python reader examples and input data](book/HUNEM_Reader_Examples_DRAFT.zip)
-- [Current PDF visual check and its limits](book/PDF_VISUAL_QA_2026-11-10.md)
-- [Lamarsh citation check](book/editorial/LAMARSH_CITATION_AUDIT_2026-11-10.md)
-- [Current 13-source exact-text screen](book/editorial/FULL_TEXT_EXACT_MATCH_AUDIT_2026-11-10.json)
+- [Current PDF visual check and its limits](book/PDF_VISUAL_QA_2027-01-01.md)
+- [Lamarsh citation check, 10 November 2026](book/editorial/LAMARSH_CITATION_AUDIT_2026-11-10.md)
+- [Exact-text screen of the current PDF, 12 sources](book/editorial/FULL_TEXT_EXACT_MATCH_AUDIT_2027-01-01.json)
 - [Source-to-claim review ledger and open items](book/editorial/ATIF_IDDIA_KONTROLU.csv)
 
 The 271-page draft develops the fuel cycle, transport and diffusion theory,
@@ -52,6 +55,14 @@ their outputs. A binary must match the host operating system. For remote
 TRUBA work, configure an authorized SSH run root and obey the cluster's
 scheduling policy.
 
+## Open items
+
+- No licensed MCNP or Serpent run and no plant-measurement validation exists.
+- The Windows workbench has not been run on a Windows computer.
+- Rights review is not finished, including the original training data behind
+  the assembly networks. Open source-to-claim rows are listed in the ledger.
+- Final engineering and editorial acceptance by the author is pending.
+
 ## Numerical solver binaries
 
 | Package | Included executables | Current check |
@@ -59,7 +70,7 @@ scheduling policy.
 | [Reviewed Linux slab and square solvers](downloads/HUNEM_RPM_reviewed_solvers_Linux_x86_64_DRAFT.zip) | `1dNodal`, `rpm` | Direct and HUNEM_RPM runs passed on TRUBA; reduced-model numerical outputs agreed with the reviewed macOS cases. |
 | [Reviewed macOS slab and square solvers](downloads/HUNEM_RPM_reviewed_solvers_macOS_x86_64_DRAFT.zip) | `1dNodal`, `rpm` | Local reviewed cases passed; compatible GNU Fortran runtime required. |
 | [Linux genetic solvers](downloads/HUNEM_RPM_GA_Linux_x86_64_DRAFT.zip) | Standard, antithetic walk, antithetic initialization | GNU Fortran 11.3.1 builds; each completed a two-iteration HUNEM_RPM run on TRUBA. Full optimization and plant validation remain open. |
-| [Linux RPM-Hex solver](downloads/HUNEM_RPM_Hex_Linux_x86_64_DRAFT.zip) | `rpmhex` | HUNEM_RPM parsed a completed teaching run; its 31.129272% power-map RMS mismatch is an output, not a validated plant state. |
+| [Linux RPM-Hex solver](downloads/HUNEM_RPM_Hex_Linux_x86_64_DRAFT.zip) | `rpmhex` | HUNEM_RPM parsed a completed teaching run; its 31.129272% power-map RMS mismatch is an output, not a validated plant state. The book's Figure 20.4 shows a different, archived run (38.9%). |
 
 The genetic executables in this archive use GNU Fortran and require compatible
 system runtime libraries, including `libgfortran.so.5` and `libquadmath.so.0`.
