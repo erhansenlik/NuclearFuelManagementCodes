@@ -67,7 +67,8 @@ TÜBİTAK ULAKBİM, High Performance and Grid Computing Center (TRUBA resources)
 - Rights review is not finished. Open source-to-claim rows are listed in the
   ledger. The original training data behind the assembly networks belong to
   the Department of Nuclear Engineering at Hacettepe University and are not
-  included here.
+  included here. Anyone who wishes to use these data may request permission
+  from Hacettepe University.
 - Final engineering and editorial acceptance by the author is pending.
 
 ## Numerical solver binaries

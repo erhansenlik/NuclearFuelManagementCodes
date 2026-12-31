@@ -2,7 +2,7 @@
 
 Current checked file: `book/In_Core_Fuel_Management_and_AI_Applications_DRAFT.pdf`
 
-SHA-256: `7a900be1fcb282520f61254615e3240ab3db633928d0af0322b28cd61d63fb4a`
+SHA-256: `acbd2356f7dad94e3a2ba27c1f845f3205c5b5b683bedbd745d76274a569a295`
 
 Extent: 271 physical A4 pages. It replaces the 10 November draft
 (`661e4c38a13cddc3c4dc58c2055a94f93b4fe2ba2fbc8f353dcfabac0e653a5e`).
@@ -24,7 +24,8 @@ touches a page edge, and only page 18 (the verso before Part I) is blank.
 - Preface: the acknowledgment uses TRUBA's standard sentence.
 - Appendix D: the original training data of the assembly networks are stated to
   belong to the Department of Nuclear Engineering at Hacettepe University. This
-  is the author's statement; no written document was reviewed.
+  is the author's statement; no written document was reviewed. Readers
+  are directed to the university for permission to use the data.
 - Command options in running text were printed with one dash instead of two
   (`--with`, `--angles`, `--dt`, `--steps`, `--run`, `--demo`,
   `--fuel-cycle-case`, `--read-mcnp-flux`). They now print, and copy, as typed.
